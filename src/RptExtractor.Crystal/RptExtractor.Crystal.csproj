@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><TargetFramework>net48</TargetFramework><PlatformTarget>x86</PlatformTarget></PropertyGroup>
+ <ItemGroup><ProjectReference Include="..\RptExtractor.Core\RptExtractor.Core.csproj" /></ItemGroup>
+ <ItemGroup>
+  <Reference Include="CrystalDecisions.CrystalReports.Engine"><HintPath>..\..\libs\crystal\CrystalDecisions.CrystalReports.Engine.dll</HintPath><Private>true</Private></Reference>
+  <Reference Include="CrystalDecisions.Enterprise.Framework">
+    <HintPath>..\..\..\..\..\..\Program Files (x86)\Business Objects\Common\3.5\managed\CrystalDecisions.Enterprise.Framework.dll</HintPath>
+  </Reference>
+  <Reference Include="CrystalDecisions.Enterprise.InfoStore">
+    <HintPath>..\..\..\..\..\..\Program Files (x86)\Business Objects\Common\3.5\managed\CrystalDecisions.Enterprise.InfoStore.dll</HintPath>
+  </Reference>
+  <Reference Include="CrystalDecisions.Shared"><HintPath>..\..\libs\crystal\CrystalDecisions.Shared.dll</HintPath><Private>true</Private></Reference>
+  <Reference Include="CrystalDecisions.ReportSource"><HintPath>..\..\libs\crystal\CrystalDecisions.ReportSource.dll</HintPath><Private>true</Private></Reference>
+ </ItemGroup>
+</Project>

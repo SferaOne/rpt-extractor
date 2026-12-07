@@ -1,0 +1,6 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+libs/crystal/*.dll
+*.raw.yaml

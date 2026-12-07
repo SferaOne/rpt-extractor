@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net48</TargetFramework><PlatformTarget>x86</PlatformTarget></PropertyGroup>
+ <ItemGroup><ProjectReference Include="..\RptExtractor.Core\RptExtractor.Core.csproj"/><ProjectReference Include="..\RptExtractor.Crystal\RptExtractor.Crystal.csproj"/></ItemGroup>
+</Project>
